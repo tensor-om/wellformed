@@ -1,0 +1,13 @@
+This file was created by CMPT_ME_BED_OP_INV_RETS using the 202312 CRSP database.
+The 1-month TBill return is from Ibbotson and Associates, Inc.
+
+,Mkt-RF,SMB,HML,RF
+192607,   2.96,  -2.30,  -2.87,   0.22
+192608,   2.64,  -1.40,   4.19,   0.25
+192609,   0.36,  -1.32,   0.01,   0.23
+192610,  -3.24,   0.04,   0.51,   0.32
+192611,   2.53,  -0.20,  -0.35,   0.31
+
+Annual Factors: January-December
+1927,  29.47,  -2.46,  -3.75,   3.12
+1928,  35.39,   4.31, -6.15,   3.56

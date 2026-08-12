@@ -1,0 +1,1806 @@
+{
+  "cases": [
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "verified_minimum_variance",
+      "outcome": "verified",
+      "population": "research_validation",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "verified_mean_variance",
+      "outcome": "verified",
+      "population": "research_validation",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "verified_market_neutral",
+      "outcome": "verified",
+      "population": "research_validation",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [
+        "FH-FXBASE"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-FXBASE"
+      ],
+      "name": "missing_fx_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-DERIV"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-DERIV",
+        "FH-PARTIAL"
+      ],
+      "name": "derivative_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-UNMAPPED"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-UNMAPPED"
+      ],
+      "name": "unmapped_vocabulary_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG",
+        "FH-SENSE"
+      ],
+      "name": "ambiguous_risk_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-UNPARSED"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE",
+        "FH-UNPARSED"
+      ],
+      "name": "unparsed_policy_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-UNPARSED"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE",
+        "FH-UNPARSED"
+      ],
+      "name": "prompt_injection_text_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-SMALLN"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE",
+        "FH-SMALLN"
+      ],
+      "name": "undersampled_covariance_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": true,
+      "failed_gates": [
+        "FEAS"
+      ],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "contradictory_position_caps",
+      "outcome": "failed_gate",
+      "population": "research_validation",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": true,
+      "failed_gates": [
+        "FEAS"
+      ],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "overlapping_group_refusal",
+      "outcome": "failed_gate",
+      "population": "research_validation",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE",
+        "FH-SUPPLIED"
+      ],
+      "name": "verified_supplied_psd_minimum_variance",
+      "outcome": "verified",
+      "population": "research_validation",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": true,
+      "failed_gates": [
+        "HORIZON"
+      ],
+      "hazards": [
+        "FH-SENSE",
+        "FH-SUPPLIED"
+      ],
+      "name": "supplied_horizon_mismatch_fails_gate",
+      "outcome": "failed_gate",
+      "population": "research_validation",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": true,
+      "failed_gates": [
+        "MEASURE"
+      ],
+      "hazards": [
+        "FH-SENSE",
+        "FH-SUPPLIED"
+      ],
+      "name": "supplied_measure_mismatch_fails_gate",
+      "outcome": "failed_gate",
+      "population": "research_validation",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [
+        "FH-ORDER"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-ORDER",
+        "FH-SENSE"
+      ],
+      "name": "supplied_omitted_asset_order_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-ORDER"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-ORDER",
+        "FH-SENSE"
+      ],
+      "name": "supplied_mismatched_asset_order_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": true,
+      "failed_gates": [
+        "PSD"
+      ],
+      "hazards": [
+        "FH-SENSE",
+        "FH-SUPPLIED"
+      ],
+      "name": "supplied_non_psd_fails_psd_gate",
+      "outcome": "failed_gate",
+      "population": "research_validation",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [
+        "FH-MEASURE",
+        "FH-PERIOD"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-MEASURE",
+        "FH-PERIOD",
+        "FH-SENSE"
+      ],
+      "name": "supplied_mu_metadata_omitted_refusal",
+      "outcome": "refused_admission",
+      "population": "research_validation",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mean-variance requested but no expected returns were supplied with the risk model. Refusing to emit minimum-variance instead of the objective the mandate named.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE",
+        "FH-SUPPLIED"
+      ],
+      "name": "supplied_mean_variance_without_mu_no_program",
+      "outcome": "no_program",
+      "population": "research_validation",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m00_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m00_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m01_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m01_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m02_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m02_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m03_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m03_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m04_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m04_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m05_risk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m05_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m06_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m06_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [
+        "FEAS"
+      ],
+      "hazards": [],
+      "name": "n2_m07_risk",
+      "outcome": "failed_gate",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [
+        "FEAS"
+      ],
+      "hazards": [],
+      "name": "n2_m07_norisk",
+      "outcome": "failed_gate",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m08_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m08_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m09_risk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m09_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG"
+      ],
+      "name": "n2_m10_risk",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG"
+      ],
+      "name": "n2_m10_norisk",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'energy' ('Keep Energy under 15%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m11_risk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'energy' ('Keep Energy under 15%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n2_m11_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m00_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m00_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m01_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m01_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m02_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m02_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m03_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m03_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m04_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m04_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Energy, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m05_risk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Energy, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m05_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m06_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m06_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [
+        "FEAS"
+      ],
+      "hazards": [],
+      "name": "n3_m07_risk",
+      "outcome": "failed_gate",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [
+        "FEAS"
+      ],
+      "hazards": [],
+      "name": "n3_m07_norisk",
+      "outcome": "failed_gate",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m08_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m08_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Energy, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m09_risk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Energy, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m09_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG"
+      ],
+      "name": "n3_m10_risk",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG"
+      ],
+      "name": "n3_m10_norisk",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m11_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
+      "failed_gates": [],
+      "hazards": [],
+      "name": "n3_m11_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m00_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m00_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m01_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m01_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m02_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m02_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m03_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m03_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m04_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m04_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m05_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m05_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m06_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m06_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m07_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m07_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m08_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m08_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: BOND, EQUITY, Energy, Financials, Government, Healthcare, Technology, common stock, treasury. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m09_risk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: BOND, EQUITY, Energy, Financials, Government, Healthcare, Technology, common stock, treasury. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m09_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG",
+        "FH-SENSE"
+      ],
+      "name": "n5_m10_risk",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG",
+        "FH-SENSE"
+      ],
+      "name": "n5_m10_norisk",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m11_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n5_m11_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m00_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m00_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m01_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m01_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m02_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m02_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m03_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m03_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m04_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m04_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m05_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m05_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m06_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m06_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m07_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m07_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m08_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m08_norisk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: BOND, EQUITY, Energy, Financials, Government, Healthcare, Technology, common stock, treasury. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m09_risk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: BOND, EQUITY, Energy, Financials, Government, Healthcare, Technology, common stock, treasury. Matching is exact (case-insensitive); partial names are not guessed.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m09_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG",
+        "FH-SENSE"
+      ],
+      "name": "n8_m10_risk",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-AMBIG"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-AMBIG",
+        "FH-SENSE"
+      ],
+      "name": "n8_m10_norisk",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m11_risk",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "n8_m11_norisk",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [
+        "FH-RETCONV"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-RETCONV",
+        "FH-SENSE"
+      ],
+      "name": "conv_unknown_convention",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-PERIOD"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-PERIOD",
+        "FH-SENSE"
+      ],
+      "name": "conv_unknown_periodicity",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [
+        "FH-PERIOD",
+        "FH-RETCONV"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-PERIOD",
+        "FH-RETCONV",
+        "FH-SENSE"
+      ],
+      "name": "conv_both_unknown",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "conv_log_returns",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [
+        "FH-UNMAPPED"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-UNMAPPED"
+      ],
+      "name": "unmapped_vocabulary",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Mean-variance requested without a risk-aversion coefficient. lambda carries dimension RATE/VARIANCE and cannot be defaulted without asserting an unexamined risk preference.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "mean_variance_lambda_none",
+      "outcome": "no_program",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "mean_variance_lambda_1",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "mean_variance_lambda_3",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE"
+      ],
+      "name": "mean_variance_lambda_10",
+      "outcome": "verified",
+      "population": "replay_corpus",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [
+        "FH-SMALLN"
+      ],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-SENSE",
+        "FH-SMALLN"
+      ],
+      "name": "singular_covariance_n_lt_p",
+      "outcome": "refused_admission",
+      "population": "replay_corpus",
+      "verdict": "rejected"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
+      "failed_gates": [],
+      "hazards": [
+        "FH-PARTIAL",
+        "FH-PARTIAL",
+        "FH-RECON"
+      ],
+      "name": "meridian_book_no_history",
+      "outcome": "no_program",
+      "population": "example_book",
+      "verdict": "degraded"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-PARTIAL",
+        "FH-PARTIAL",
+        "FH-RECON"
+      ],
+      "name": "meridian_book_with_prices",
+      "outcome": "verified",
+      "population": "example_book",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-PARTIAL",
+        "FH-PARTIAL",
+        "FH-RECON",
+        "FH-SUPPLIED"
+      ],
+      "name": "meridian_book_with_vendor_minvar",
+      "outcome": "verified",
+      "population": "example_book",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [],
+      "hazards": [
+        "FH-PARTIAL",
+        "FH-PARTIAL",
+        "FH-RECON",
+        "FH-SUPPLIED"
+      ],
+      "name": "meridian_book_with_vendor_meanvar",
+      "outcome": "verified",
+      "population": "example_book",
+      "verdict": "admitted"
+    },
+    {
+      "blocking_hazards": [],
+      "contract_sourced": false,
+      "failed_gates": [
+        "HORIZON"
+      ],
+      "hazards": [
+        "FH-PARTIAL",
+        "FH-PARTIAL",
+        "FH-RECON",
+        "FH-SUPPLIED"
+      ],
+      "name": "meridian_book_with_vendor_horizon_fail",
+      "outcome": "failed_gate",
+      "population": "example_book",
+      "verdict": "admitted"
+    }
+  ],
+  "contract_sourced_gate_failures": 5,
+  "n_cases": 131,
+  "note": "An admission rate is a description of the decision surface, not a measure of quality. Refusals are the load-bearing half of the number.",
+  "outcomes": {
+    "failed_gate": 10,
+    "no_program": 24,
+    "refused_admission": 23,
+    "verified": 74
+  },
+  "phi_signoff": {
+    "exact_entries": 45,
+    "fraction_signed": 0.0,
+    "note": "Sign-off covers phi VOCABULARY -- whether a word on a desk denotes the primitive it is mapped to. No test in this repository can establish it, and this study does not attempt to: the figure is whatever the sign-off store holds.",
+    "reviewers": [],
+    "signed_off": 0,
+    "store": "phi_signoff.json",
+    "store_present": false,
+    "unsigned": 45
+  },
+  "populations": {
+    "example_book": {
+      "n_cases": 5,
+      "outcomes": {
+        "failed_gate": 1,
+        "no_program": 1,
+        "verified": 3
+      },
+      "verdicts": {
+        "admitted": 4,
+        "degraded": 1
+      }
+    },
+    "replay_corpus": {
+      "n_cases": 106,
+      "outcomes": {
+        "failed_gate": 4,
+        "no_program": 22,
+        "refused_admission": 13,
+        "verified": 67
+      },
+      "verdicts": {
+        "admitted": 49,
+        "degraded": 44,
+        "rejected": 13
+      }
+    },
+    "research_validation": {
+      "n_cases": 20,
+      "outcomes": {
+        "failed_gate": 5,
+        "no_program": 1,
+        "refused_admission": 10,
+        "verified": 4
+      },
+      "verdicts": {
+        "admitted": 8,
+        "degraded": 2,
+        "rejected": 10
+      }
+    }
+  },
+  "replay_corpus_meta": {
+    "distinct_holdings_templates": 7,
+    "n_cases": 106
+  },
+  "reproduce": "python3 benchmarks/admission_study.py",
+  "study": "admission",
+  "top_blocking_hazards": [
+    {
+      "code": "FH-AMBIG",
+      "count": 9
+    },
+    {
+      "code": "FH-PERIOD",
+      "count": 3
+    },
+    {
+      "code": "FH-ORDER",
+      "count": 2
+    },
+    {
+      "code": "FH-RETCONV",
+      "count": 2
+    },
+    {
+      "code": "FH-SMALLN",
+      "count": 2
+    },
+    {
+      "code": "FH-UNMAPPED",
+      "count": 2
+    },
+    {
+      "code": "FH-UNPARSED",
+      "count": 2
+    },
+    {
+      "code": "FH-DERIV",
+      "count": 1
+    },
+    {
+      "code": "FH-FXBASE",
+      "count": 1
+    },
+    {
+      "code": "FH-MEASURE",
+      "count": 1
+    }
+  ],
+  "top_failed_gates": [
+    {
+      "code": "FEAS",
+      "count": 6
+    },
+    {
+      "code": "HORIZON",
+      "count": 2
+    },
+    {
+      "code": "MEASURE",
+      "count": 1
+    },
+    {
+      "code": "PSD",
+      "count": 1
+    }
+  ],
+  "top_hazards": [
+    {
+      "code": "FH-SENSE",
+      "count": 74
+    },
+    {
+      "code": "FH-PARTIAL",
+      "count": 11
+    },
+    {
+      "code": "FH-AMBIG",
+      "count": 9
+    },
+    {
+      "code": "FH-SUPPLIED",
+      "count": 8
+    },
+    {
+      "code": "FH-RECON",
+      "count": 5
+    },
+    {
+      "code": "FH-PERIOD",
+      "count": 3
+    },
+    {
+      "code": "FH-ORDER",
+      "count": 2
+    },
+    {
+      "code": "FH-RETCONV",
+      "count": 2
+    },
+    {
+      "code": "FH-SMALLN",
+      "count": 2
+    },
+    {
+      "code": "FH-UNMAPPED",
+      "count": 2
+    },
+    {
+      "code": "FH-UNPARSED",
+      "count": 2
+    },
+    {
+      "code": "FH-DERIV",
+      "count": 1
+    },
+    {
+      "code": "FH-FXBASE",
+      "count": 1
+    },
+    {
+      "code": "FH-MEASURE",
+      "count": 1
+    }
+  ],
+  "verdicts": {
+    "admitted": 61,
+    "degraded": 47,
+    "rejected": 23
+  }
+}

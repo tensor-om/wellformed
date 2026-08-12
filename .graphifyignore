@@ -1,0 +1,20 @@
+# Generated outputs — not source code
+deterministic_verify/
+output/
+harvester_output/
+
+# Build artifacts
+__pycache__/
+*.pyc
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.lake/
+build/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

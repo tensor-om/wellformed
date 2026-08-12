@@ -1,0 +1,9 @@
+ticker,shares,mark,market value,security_type,gics_sector,ccy,fxrate,domicile
+NVDA,"1,250",$118.42,"$148,025.00",Common Stock,Technology,USD,,US
+MSFT,300,$411.22,"$123,366.00",common stock,Technology,USD,,US
+SHEL,900,£27.56,"£24,804.00",ordinary shares,Energy,GBP,1.27,GB
+JNJ,400,$156.74,"$62,696.00",Common Stock,Healthcare,USD,,US
+TLT,"1,100",$92.85,"$102,135.00",ETF,Government,USD,,US
+T 4.25 2034,250,$96.50,"$25,000.00",corporate bond,Corporate,USD,,US
+XOM,(400),$114.30,"($45,720.00)",common stock,Energy,USD,,US
+BIL,"5,000",$91.44,"$457,200.00",t-bill,Cash,USD,,US

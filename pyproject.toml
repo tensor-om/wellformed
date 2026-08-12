@@ -1,0 +1,55 @@
+[project]
+name = "wellformed"
+version = "0.2.0"
+description = "Deterministic translation of portfolio composition into formal optimization algebra"
+authors = [{ name = "Om Patel" }]
+license = "MIT"
+requires-python = ">=3.11"
+# No runtime dependencies. numpy, scipy and hypothesis are DEV-only oracles used
+# by tests/test_fin_oracle.py and tests/test_fin_properties.py; both skip cleanly
+# when absent, so `fin/` remains stdlib-only in any environment that imports it.
+
+[project.optional-dependencies]
+dev = ["pytest", "mypy", "numpy", "scipy", "hypothesis", "coverage", "pyflakes"]
+
+[project.scripts]
+fin-translate = "fin_translate:main"
+
+[tool.setuptools]
+py-modules = ["fin_translate"]
+
+[tool.setuptools.packages.find]
+include = ["fin*", "benchmarks*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+exclude = ["__pycache__"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501", "E402"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["F401"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = "tests.*"
+disallow_untyped_defs = false
+disallow_incomplete_defs = false
