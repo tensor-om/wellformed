@@ -96,14 +96,16 @@ def test_numeric_residue_is_unparsed_not_grammar():
     assert any("30" in h.subject for h in unparsed)
 
 
-def test_decimal_split_residue_is_unparsed_not_grammar():
-    """Sentence split on '.' inside 12.5% must not tag '5%' as grammar."""
+def test_decimal_percent_cap_is_not_split_on_dot():
+    """12.5% must stay one fragment; splitting on the decimal dot broke caps."""
     bp = from_holdings_csv(CSV)
     bp = from_mandate_text(bp, "Keep Technology under 12.5%. Long only.")
-    grammar = [h for h in bp.hazards if h.code == "FH-GRAMMAR"]
-    unparsed = [h for h in bp.hazards if h.code == "FH-UNPARSED"]
-    assert not any("5%" in h.subject for h in grammar)
-    assert any("5%" in h.subject for h in unparsed)
+    assert "FH-UNPARSED" not in _codes(bp)
+    assert "FH-GRAMMAR" not in _codes(bp)
+    groups = [d for d in bp.declared if d.primitive == "GROUP_EXPOSURE"]
+    assert len(groups) == 1
+    assert groups[0].params["group"] == "technology"
+    assert groups[0].params["upper"] == pytest.approx(0.125)
 
 
 def test_demo_case_a_is_admitted_and_verified():

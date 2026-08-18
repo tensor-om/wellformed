@@ -952,7 +952,11 @@ def from_mandate_text(bp: PortfolioBlueprint, text: str) -> PortfolioBlueprint:
     # Split on sentence boundaries, and on a comma ONLY when followed by
     # "and"/"then". The lookahead must be mandatory: with a trailing '?' it
     # always succeeded, so every bare comma split its clause in half.
-    fragments = [f.strip() for f in re.split(r"[.;\n]|,\s*(?=and\b|then\b)", text) if f.strip()]
+    fragments = [
+        f.strip()
+        for f in re.split(r"(?<!\d)[.;\n](?!\d)|,\s*(?=and\b|then\b)", text)
+        if f.strip()
+    ]
 
     for frag in fragments:
         matches = PhiFin.parse_intent_matches(frag)
