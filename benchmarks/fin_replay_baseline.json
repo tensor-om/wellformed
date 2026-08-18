@@ -1,6 +1,6 @@
 {
   "n_cases": 106,
-  "phi_fingerprint": "5ae2ff5a2873d1aa",
+  "phi_fingerprint": "37873e4107269bd4",
   "records": [
     {
       "blueprint_hash": "403f0d091cc91925",
@@ -91,7 +91,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "45fb6e2d4b06dfed",
+      "blueprint_hash": "e8f0c6d6981a8656",
       "error": "",
       "gates": {
         "DIM": true,
@@ -107,13 +107,13 @@
       "n_constraints": 2,
       "name": "n2_m02_risk",
       "objective": "minimum_variance",
-      "program_hash": "1b22afc01275edd5",
+      "program_hash": "565ee2bba395bb1a",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "72be6a5a55754db7",
+      "blueprint_hash": "f47d7794f1358e5b",
       "error": "",
       "gates": {
         "DIM": true,
@@ -129,7 +129,7 @@
       "n_constraints": 2,
       "name": "n2_m02_norisk",
       "objective": null,
-      "program_hash": "2cca44739b17b71b",
+      "program_hash": "7514d92c271835a7",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
@@ -179,7 +179,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "75198159dd37bf5f",
+      "blueprint_hash": "53163c3de849a73b",
       "error": "",
       "gates": {
         "DIM": true,
@@ -195,13 +195,13 @@
       "n_constraints": 3,
       "name": "n2_m04_risk",
       "objective": "minimum_variance",
-      "program_hash": "2b6cd234d3f9e0bf",
+      "program_hash": "6442ab6125cdd603",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "74add3ceb2f1eabe",
+      "blueprint_hash": "608cfe5eba213407",
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "gates": {},
       "n_constraints": null,
@@ -213,7 +213,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "3ad51c51980c0252",
+      "blueprint_hash": "1912bf29838f7195",
       "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group n",
       "gates": {},
       "n_constraints": null,
@@ -225,7 +225,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "9bc2e8a76caab56c",
+      "blueprint_hash": "0c2de630bf25b85a",
       "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group n",
       "gates": {},
       "n_constraints": null,
@@ -281,7 +281,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "aa08191ca65bd47c",
+      "blueprint_hash": "2ff00c85bc365531",
       "error": "",
       "gates": {
         "DIM": true,
@@ -297,13 +297,13 @@
       "n_constraints": 3,
       "name": "n2_m07_risk",
       "objective": "minimum_variance",
-      "program_hash": "0f7a5e286d63382a",
+      "program_hash": "ffc6850b8c9ac97b",
       "tensor_schema": null,
       "verdict": "admitted",
       "verified": false
     },
     {
-      "blueprint_hash": "aa81eeeeab412043",
+      "blueprint_hash": "552eb5904d23af21",
       "error": "",
       "gates": {
         "DIM": true,
@@ -319,13 +319,13 @@
       "n_constraints": 3,
       "name": "n2_m07_norisk",
       "objective": null,
-      "program_hash": "689a556830974470",
+      "program_hash": "0ee03a470bf1fb48",
       "tensor_schema": null,
       "verdict": "degraded",
       "verified": false
     },
     {
-      "blueprint_hash": "dcbab68f997017b1",
+      "blueprint_hash": "ccee60a43d3261a2",
       "error": "",
       "gates": {
         "DIM": true,
@@ -341,13 +341,13 @@
       "n_constraints": 2,
       "name": "n2_m08_risk",
       "objective": "minimum_variance",
-      "program_hash": "0faab9ba925df699",
+      "program_hash": "ee50c05d33191b24",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "8346eeda394fb52b",
+      "blueprint_hash": "e6d4cd8f3402d5bd",
       "error": "",
       "gates": {
         "DIM": true,
@@ -363,13 +363,13 @@
       "n_constraints": 2,
       "name": "n2_m08_norisk",
       "objective": null,
-      "program_hash": "a035bd8cd0c5a18d",
+      "program_hash": "e23634d1dae38e7a",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
     },
     {
-      "blueprint_hash": "49a98666918fc030",
+      "blueprint_hash": "6cd479fd9cbe14d8",
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name",
       "gates": {},
       "n_constraints": null,
@@ -381,7 +381,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "8ce6916699e04dcc",
+      "blueprint_hash": "c616ba680f648189",
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name",
       "gates": {},
       "n_constraints": null,
@@ -393,7 +393,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "82ed0741a339838a",
+      "blueprint_hash": "201b7a1522881443",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -405,7 +405,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "6c904ba3f0cf208f",
+      "blueprint_hash": "388335071decd7d0",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -417,7 +417,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "de5fd0a88c102993",
+      "blueprint_hash": "7d1a84dbc677065c",
       "error": "Mandate constrains group 'energy' ('Keep Energy under 15%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or re",
       "gates": {},
       "n_constraints": null,
@@ -429,7 +429,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "408a8ee13703f69a",
+      "blueprint_hash": "de87d3566e63f251",
       "error": "Mandate constrains group 'energy' ('Keep Energy under 15%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or re",
       "gates": {},
       "n_constraints": null,
@@ -529,7 +529,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "1904c56bea0e0dce",
+      "blueprint_hash": "cafdd4eb5b44a600",
       "error": "",
       "gates": {
         "DIM": true,
@@ -545,13 +545,13 @@
       "n_constraints": 2,
       "name": "n3_m02_risk",
       "objective": "minimum_variance",
-      "program_hash": "720d8a675789e86f",
+      "program_hash": "a8a5fe03118ce580",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "a39eca2af06cac65",
+      "blueprint_hash": "124b4f12cd5f955e",
       "error": "",
       "gates": {
         "DIM": true,
@@ -567,7 +567,7 @@
       "n_constraints": 2,
       "name": "n3_m02_norisk",
       "objective": null,
-      "program_hash": "a8e74bd2efbc15f1",
+      "program_hash": "ed7eb22c15700d42",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
@@ -617,7 +617,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "5c19a0300647d580",
+      "blueprint_hash": "1f0860dd4fb2fae9",
       "error": "",
       "gates": {
         "DIM": true,
@@ -633,13 +633,13 @@
       "n_constraints": 3,
       "name": "n3_m04_risk",
       "objective": "minimum_variance",
-      "program_hash": "487c7d3f7a0cccbd",
+      "program_hash": "09675a04d83ca37d",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "ab57159437a45ed1",
+      "blueprint_hash": "c3fd73c02901183e",
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "gates": {},
       "n_constraints": null,
@@ -651,7 +651,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "7a83e8564cb52c78",
+      "blueprint_hash": "1725775fc917370f",
       "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group n",
       "gates": {},
       "n_constraints": null,
@@ -663,7 +663,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "0a942fe1195d53f9",
+      "blueprint_hash": "7284a1f3ee6262cc",
       "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group n",
       "gates": {},
       "n_constraints": null,
@@ -719,7 +719,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "27720d1d198a61a5",
+      "blueprint_hash": "b27481728bb2caf4",
       "error": "",
       "gates": {
         "DIM": true,
@@ -735,13 +735,13 @@
       "n_constraints": 3,
       "name": "n3_m07_risk",
       "objective": "minimum_variance",
-      "program_hash": "ae5d1d3d10b23fbc",
+      "program_hash": "dc58f3c56c771937",
       "tensor_schema": null,
       "verdict": "admitted",
       "verified": false
     },
     {
-      "blueprint_hash": "bb051bcf9962947b",
+      "blueprint_hash": "e62714f1e9b3b3b6",
       "error": "",
       "gates": {
         "DIM": true,
@@ -757,13 +757,13 @@
       "n_constraints": 3,
       "name": "n3_m07_norisk",
       "objective": null,
-      "program_hash": "f21da013de120352",
+      "program_hash": "d72320dc9a72fb31",
       "tensor_schema": null,
       "verdict": "degraded",
       "verified": false
     },
     {
-      "blueprint_hash": "856272dfdebb6c89",
+      "blueprint_hash": "5c482e23e107a024",
       "error": "",
       "gates": {
         "DIM": true,
@@ -779,13 +779,13 @@
       "n_constraints": 2,
       "name": "n3_m08_risk",
       "objective": "minimum_variance",
-      "program_hash": "5d0509cbc09195d9",
+      "program_hash": "4a6231f41ae43191",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "01ba11c44632cc63",
+      "blueprint_hash": "a15c2d4b809e844d",
       "error": "",
       "gates": {
         "DIM": true,
@@ -801,13 +801,13 @@
       "n_constraints": 2,
       "name": "n3_m08_norisk",
       "objective": null,
-      "program_hash": "51cec949861da877",
+      "program_hash": "319180e9eee60eb3",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
     },
     {
-      "blueprint_hash": "cf2dec98ca467292",
+      "blueprint_hash": "2ed1f581acd005b5",
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name",
       "gates": {},
       "n_constraints": null,
@@ -819,7 +819,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "da096bfca8418ad7",
+      "blueprint_hash": "910632d9177fe068",
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name",
       "gates": {},
       "n_constraints": null,
@@ -831,7 +831,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "4f2ae0bc8e6f116b",
+      "blueprint_hash": "541f1cb8fb09f614",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -843,7 +843,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "0ac070f591c8be3f",
+      "blueprint_hash": "e7d375c54b6f14f4",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -855,7 +855,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "a8e8a0df679e789d",
+      "blueprint_hash": "caae457ffc833b38",
       "error": "",
       "gates": {
         "DIM": true,
@@ -871,13 +871,13 @@
       "n_constraints": 3,
       "name": "n3_m11_risk",
       "objective": "minimum_variance",
-      "program_hash": "51e4cab9dd490db3",
+      "program_hash": "d1174af8f8e077d0",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "cbbc2d2d8801a6d3",
+      "blueprint_hash": "1bede568a47019b0",
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "gates": {},
       "n_constraints": null,
@@ -977,7 +977,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "c9e8af6d66b7fbd4",
+      "blueprint_hash": "6b34fdd81b464898",
       "error": "",
       "gates": {
         "DIM": true,
@@ -993,13 +993,13 @@
       "n_constraints": 2,
       "name": "n5_m02_risk",
       "objective": "minimum_variance",
-      "program_hash": "d406ebdf5df6fd0a",
+      "program_hash": "2756bcef79364494",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "5279ba990433b1aa",
+      "blueprint_hash": "c00d604605966624",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1015,7 +1015,7 @@
       "n_constraints": 2,
       "name": "n5_m02_norisk",
       "objective": null,
-      "program_hash": "7de09df16c788615",
+      "program_hash": "7e35aab983416427",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
@@ -1065,7 +1065,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "d3e0dd6ff6ee260a",
+      "blueprint_hash": "c6015a408b939da6",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1081,13 +1081,13 @@
       "n_constraints": 3,
       "name": "n5_m04_risk",
       "objective": "minimum_variance",
-      "program_hash": "075507a87de630b2",
+      "program_hash": "0c829a31c5c59e20",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "0c0876db15e11b18",
+      "blueprint_hash": "d166efa9f9091691",
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "gates": {},
       "n_constraints": null,
@@ -1099,7 +1099,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "d88fb89fd90da2ea",
+      "blueprint_hash": "8640b96bd11826df",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1115,13 +1115,13 @@
       "n_constraints": 3,
       "name": "n5_m05_risk",
       "objective": "minimum_variance",
-      "program_hash": "7b6c046fbad5b0c8",
+      "program_hash": "406a188063624aaa",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "b318f0d93444f0d8",
+      "blueprint_hash": "a690d07ba86de909",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1137,7 +1137,7 @@
       "n_constraints": 3,
       "name": "n5_m05_norisk",
       "objective": null,
-      "program_hash": "dc2a5053b41947d2",
+      "program_hash": "077403fd073cadf1",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
@@ -1187,7 +1187,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "6d57f76e2a388b68",
+      "blueprint_hash": "280b0cfec72993bf",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1203,13 +1203,13 @@
       "n_constraints": 3,
       "name": "n5_m07_risk",
       "objective": "minimum_variance",
-      "program_hash": "0c2074b9bde3c3a0",
+      "program_hash": "65e557fe34aefeb0",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "03a8f83b4a955c5f",
+      "blueprint_hash": "d8aa3acfce632b24",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1225,13 +1225,13 @@
       "n_constraints": 3,
       "name": "n5_m07_norisk",
       "objective": null,
-      "program_hash": "6fd9a2574f6a5a9a",
+      "program_hash": "468fee35a3c75c00",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
     },
     {
-      "blueprint_hash": "813271c12d428bb4",
+      "blueprint_hash": "924aeb45874fae04",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1247,13 +1247,13 @@
       "n_constraints": 2,
       "name": "n5_m08_risk",
       "objective": "minimum_variance",
-      "program_hash": "407c4ae6458ce24d",
+      "program_hash": "fc90a778f60cf2ae",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "9a719b7485a532b7",
+      "blueprint_hash": "dcae95e869a672f2",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1269,13 +1269,13 @@
       "n_constraints": 2,
       "name": "n5_m08_norisk",
       "objective": null,
-      "program_hash": "2ca40d8e626374a1",
+      "program_hash": "9e931ba8b8617a50",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
     },
     {
-      "blueprint_hash": "7efadae8afada8c3",
+      "blueprint_hash": "36bebc672fe40171",
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name",
       "gates": {},
       "n_constraints": null,
@@ -1287,7 +1287,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "10e2c40a0c8c7830",
+      "blueprint_hash": "2c698bd4b7e52041",
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name",
       "gates": {},
       "n_constraints": null,
@@ -1299,7 +1299,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "6c8444f79621e223",
+      "blueprint_hash": "3739596f941d4514",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -1311,7 +1311,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "7b559d5a317d60ec",
+      "blueprint_hash": "2d1b57a388abeb1d",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -1323,7 +1323,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "60254f8db4810f5c",
+      "blueprint_hash": "341ba423349d15c9",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1339,13 +1339,13 @@
       "n_constraints": 3,
       "name": "n5_m11_risk",
       "objective": "minimum_variance",
-      "program_hash": "9f18abc2e464fece",
+      "program_hash": "d7ef58760ff8004e",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "d6c3ece4599c2b52",
+      "blueprint_hash": "a05ae2287e4e5b40",
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "gates": {},
       "n_constraints": null,
@@ -1445,7 +1445,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "2da47dde52e6055e",
+      "blueprint_hash": "c3b263f70d6d8798",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1461,13 +1461,13 @@
       "n_constraints": 2,
       "name": "n8_m02_risk",
       "objective": "minimum_variance",
-      "program_hash": "472a15a67ee78ac0",
+      "program_hash": "7a34826ba7f6c636",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "58572add740f6ac8",
+      "blueprint_hash": "396c5524576509fd",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1483,7 +1483,7 @@
       "n_constraints": 2,
       "name": "n8_m02_norisk",
       "objective": null,
-      "program_hash": "48aa7eea2acb9c58",
+      "program_hash": "7d0a2bc68d064d01",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
@@ -1533,7 +1533,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "2f4fa42083d75677",
+      "blueprint_hash": "32a3a439f9f5ad3b",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1549,13 +1549,13 @@
       "n_constraints": 3,
       "name": "n8_m04_risk",
       "objective": "minimum_variance",
-      "program_hash": "f57cd61735c1d24f",
+      "program_hash": "005ecd9da49aeb5b",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "9420dcdf93debe13",
+      "blueprint_hash": "86e6b847fa446e9d",
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "gates": {},
       "n_constraints": null,
@@ -1567,7 +1567,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "42050e3f51dd8e40",
+      "blueprint_hash": "743f617d3e2c63f0",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1583,13 +1583,13 @@
       "n_constraints": 3,
       "name": "n8_m05_risk",
       "objective": "minimum_variance",
-      "program_hash": "38d041cf08058eb7",
+      "program_hash": "9f3352bca4aaea67",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "563db8b2285febc7",
+      "blueprint_hash": "1e88fd8145c197ff",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1605,7 +1605,7 @@
       "n_constraints": 3,
       "name": "n8_m05_norisk",
       "objective": null,
-      "program_hash": "48cb577ba3c57c9c",
+      "program_hash": "4cf3fa9d05ef5f20",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
@@ -1655,7 +1655,7 @@
       "verified": true
     },
     {
-      "blueprint_hash": "6b4cea98b2403df4",
+      "blueprint_hash": "119b7f33e3a1156f",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1671,13 +1671,13 @@
       "n_constraints": 3,
       "name": "n8_m07_risk",
       "objective": "minimum_variance",
-      "program_hash": "2189e2b10ecd4211",
+      "program_hash": "c8900ffeb7de3e38",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "074755b75dd5db8d",
+      "blueprint_hash": "d135ef6351147b7f",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1693,13 +1693,13 @@
       "n_constraints": 3,
       "name": "n8_m07_norisk",
       "objective": null,
-      "program_hash": "5ac7b39224fa218c",
+      "program_hash": "2017d8fd6a99daf4",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
     },
     {
-      "blueprint_hash": "7ccfea0734a5a78b",
+      "blueprint_hash": "1bc80fd32fa35db9",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1715,13 +1715,13 @@
       "n_constraints": 2,
       "name": "n8_m08_risk",
       "objective": "minimum_variance",
-      "program_hash": "a4e7df4dd9396218",
+      "program_hash": "f36500112a4e3be0",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "5eb75b294c2f63f2",
+      "blueprint_hash": "e77058e918fff19c",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1737,13 +1737,13 @@
       "n_constraints": 2,
       "name": "n8_m08_norisk",
       "objective": null,
-      "program_hash": "2f477cd4eeb019c0",
+      "program_hash": "0d9031e923177503",
       "tensor_schema": "80f2710803d56163",
       "verdict": "degraded",
       "verified": true
     },
     {
-      "blueprint_hash": "30f2bf6bb7f9918f",
+      "blueprint_hash": "84a25255fab816b5",
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name",
       "gates": {},
       "n_constraints": null,
@@ -1755,7 +1755,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "f020fbadc3e81ec0",
+      "blueprint_hash": "c3a18812e8cda0e9",
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name",
       "gates": {},
       "n_constraints": null,
@@ -1767,7 +1767,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "917f399c69b754e9",
+      "blueprint_hash": "1a348889149dac21",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -1779,7 +1779,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "3769f55195183a59",
+      "blueprint_hash": "948967989d09ebec",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -1791,7 +1791,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "08ee87bba99eb331",
+      "blueprint_hash": "96238598dda430e6",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1807,13 +1807,13 @@
       "n_constraints": 3,
       "name": "n8_m11_risk",
       "objective": "minimum_variance",
-      "program_hash": "54e83b69be28109e",
+      "program_hash": "7807d0e9b3104e7a",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "fd2adb768aeb4d9b",
+      "blueprint_hash": "ff14309a4ef3d5d1",
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "gates": {},
       "n_constraints": null,
@@ -1825,7 +1825,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "8afa02bb0e0d09af",
+      "blueprint_hash": "132e7cd5764ad027",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -1837,7 +1837,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "19ad9a9273490e41",
+      "blueprint_hash": "94261d2308ce618f",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -1849,7 +1849,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "57cb804ecfdbe85d",
+      "blueprint_hash": "5ea59fc90b420208",
       "error": "",
       "gates": {},
       "n_constraints": null,
@@ -1861,7 +1861,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "c98c8c1a3c490158",
+      "blueprint_hash": "95cffe661beb3b05",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1877,7 +1877,7 @@
       "n_constraints": 2,
       "name": "conv_log_returns",
       "objective": "minimum_variance",
-      "program_hash": "081d5b2b92288fcd",
+      "program_hash": "ab0fe9dba1578f0b",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
@@ -1895,7 +1895,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "21330af9b2cd4d05",
+      "blueprint_hash": "aafd1a140fce47bf",
       "error": "Mean-variance requested without a risk-aversion coefficient. lambda carries dimension RATE/VARIANCE and cannot be defaulted without asserting an unexamined risk preference.",
       "gates": {},
       "n_constraints": null,
@@ -1907,7 +1907,7 @@
       "verified": null
     },
     {
-      "blueprint_hash": "21330af9b2cd4d05",
+      "blueprint_hash": "aafd1a140fce47bf",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1923,13 +1923,13 @@
       "n_constraints": 2,
       "name": "mean_variance_lambda_1",
       "objective": "mean_variance_utility",
-      "program_hash": "31720968fc820d00",
+      "program_hash": "37bc4ed2549e60d3",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "21330af9b2cd4d05",
+      "blueprint_hash": "aafd1a140fce47bf",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1945,13 +1945,13 @@
       "n_constraints": 2,
       "name": "mean_variance_lambda_3",
       "objective": "mean_variance_utility",
-      "program_hash": "e845dfe9e22c79f6",
+      "program_hash": "7997de0dc92668b3",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "21330af9b2cd4d05",
+      "blueprint_hash": "aafd1a140fce47bf",
       "error": "",
       "gates": {
         "DIM": true,
@@ -1967,13 +1967,13 @@
       "n_constraints": 2,
       "name": "mean_variance_lambda_10",
       "objective": "mean_variance_utility",
-      "program_hash": "9934fe36ae1cf24c",
+      "program_hash": "189ed5e0f48e39af",
       "tensor_schema": "80f2710803d56163",
       "verdict": "admitted",
       "verified": true
     },
     {
-      "blueprint_hash": "974cc4a708e97d68",
+      "blueprint_hash": "923ccff4e30d0d89",
       "error": "",
       "gates": {},
       "n_constraints": null,

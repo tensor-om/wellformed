@@ -5,6 +5,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "verified_minimum_variance",
@@ -17,6 +18,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "verified_mean_variance",
@@ -131,6 +133,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE",
         "FH-SMALLN"
       ],
@@ -146,6 +149,7 @@
         "FEAS"
       ],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "contradictory_position_caps",
@@ -172,6 +176,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE",
         "FH-SUPPLIED"
       ],
@@ -187,6 +192,7 @@
         "HORIZON"
       ],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE",
         "FH-SUPPLIED"
       ],
@@ -202,6 +208,7 @@
         "MEASURE"
       ],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE",
         "FH-SUPPLIED"
       ],
@@ -217,6 +224,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-ORDER",
         "FH-SENSE"
       ],
@@ -232,6 +240,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-ORDER",
         "FH-SENSE"
       ],
@@ -247,6 +256,7 @@
         "PSD"
       ],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE",
         "FH-SUPPLIED"
       ],
@@ -263,6 +273,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-MEASURE",
         "FH-PERIOD",
         "FH-SENSE"
@@ -278,6 +289,7 @@
       "error": "Mean-variance requested but no expected returns were supplied with the risk model. Refusing to emit minimum-variance instead of the objective the mandate named.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE",
         "FH-SUPPLIED"
       ],
@@ -330,7 +342,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m02_risk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -340,7 +354,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m02_norisk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -370,7 +386,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m04_risk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -381,7 +399,9 @@
       "contract_sourced": false,
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m04_norisk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -392,7 +412,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m05_risk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -403,7 +425,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m05_norisk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -435,7 +459,9 @@
       "failed_gates": [
         "FEAS"
       ],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m07_risk",
       "outcome": "failed_gate",
       "population": "replay_corpus",
@@ -447,7 +473,9 @@
       "failed_gates": [
         "FEAS"
       ],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m07_norisk",
       "outcome": "failed_gate",
       "population": "replay_corpus",
@@ -457,7 +485,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m08_risk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -467,7 +497,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m08_norisk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -478,7 +510,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m09_risk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -489,7 +523,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m09_norisk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -528,7 +564,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'energy' ('Keep Energy under 15%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m11_risk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -539,7 +577,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'energy' ('Keep Energy under 15%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n2_m11_norisk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -589,7 +629,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m02_risk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -599,7 +641,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m02_norisk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -629,7 +673,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m04_risk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -640,7 +686,9 @@
       "contract_sourced": false,
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m04_norisk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -651,7 +699,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Energy, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m05_risk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -662,7 +712,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'government' ('At least 10% in Government'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Energy, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m05_norisk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -694,7 +746,9 @@
       "failed_gates": [
         "FEAS"
       ],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m07_risk",
       "outcome": "failed_gate",
       "population": "replay_corpus",
@@ -706,7 +760,9 @@
       "failed_gates": [
         "FEAS"
       ],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m07_norisk",
       "outcome": "failed_gate",
       "population": "replay_corpus",
@@ -716,7 +772,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m08_risk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -726,7 +784,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m08_norisk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -737,7 +797,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Energy, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m09_risk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -748,7 +810,9 @@
       "contract_sourced": false,
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: EQUITY, Energy, Healthcare, Technology, common stock. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m09_norisk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -786,7 +850,9 @@
       "blocking_hazards": [],
       "contract_sourced": false,
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m11_risk",
       "outcome": "verified",
       "population": "replay_corpus",
@@ -797,7 +863,9 @@
       "contract_sourced": false,
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "failed_gates": [],
-      "hazards": [],
+      "hazards": [
+        "FH-GRAMMAR"
+      ],
       "name": "n3_m11_norisk",
       "outcome": "no_program",
       "population": "replay_corpus",
@@ -856,6 +924,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m02_risk",
@@ -868,6 +937,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m02_norisk",
@@ -904,6 +974,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m04_risk",
@@ -917,6 +988,7 @@
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m04_norisk",
@@ -929,6 +1001,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m05_risk",
@@ -941,6 +1014,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m05_norisk",
@@ -977,6 +1051,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m07_risk",
@@ -989,6 +1064,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m07_norisk",
@@ -1001,6 +1077,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m08_risk",
@@ -1013,6 +1090,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m08_norisk",
@@ -1026,6 +1104,7 @@
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: BOND, EQUITY, Energy, Financials, Government, Healthcare, Technology, common stock, treasury. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m09_risk",
@@ -1039,6 +1118,7 @@
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: BOND, EQUITY, Energy, Financials, Government, Healthcare, Technology, common stock, treasury. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m09_norisk",
@@ -1081,6 +1161,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m11_risk",
@@ -1094,6 +1175,7 @@
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n5_m11_norisk",
@@ -1154,6 +1236,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m02_risk",
@@ -1166,6 +1249,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m02_norisk",
@@ -1202,6 +1286,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m04_risk",
@@ -1215,6 +1300,7 @@
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m04_norisk",
@@ -1227,6 +1313,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m05_risk",
@@ -1239,6 +1326,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m05_norisk",
@@ -1275,6 +1363,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m07_risk",
@@ -1287,6 +1376,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m07_norisk",
@@ -1299,6 +1389,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m08_risk",
@@ -1311,6 +1402,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m08_norisk",
@@ -1324,6 +1416,7 @@
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: BOND, EQUITY, Energy, Financials, Government, Healthcare, Technology, common stock, treasury. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m09_risk",
@@ -1337,6 +1430,7 @@
       "error": "Mandate constrains group 'utilities' ('Keep Utilities under 10%'), which matches no position in the book. A program omitting it would be weaker than the mandate it claims to encode. Fix the group name or remove the clause. Groups present in this book: BOND, EQUITY, Energy, Financials, Government, Healthcare, Technology, common stock, treasury. Matching is exact (case-insensitive); partial names are not guessed.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m09_norisk",
@@ -1379,6 +1473,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m11_risk",
@@ -1392,6 +1487,7 @@
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "n8_m11_norisk",
@@ -1406,6 +1502,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-RETCONV",
         "FH-SENSE"
       ],
@@ -1421,6 +1518,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-PERIOD",
         "FH-SENSE"
       ],
@@ -1437,6 +1535,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-PERIOD",
         "FH-RETCONV",
         "FH-SENSE"
@@ -1451,6 +1550,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "conv_log_returns",
@@ -1478,6 +1578,7 @@
       "error": "Mean-variance requested without a risk-aversion coefficient. lambda carries dimension RATE/VARIANCE and cannot be defaulted without asserting an unexamined risk preference.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "mean_variance_lambda_none",
@@ -1490,6 +1591,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "mean_variance_lambda_1",
@@ -1502,6 +1604,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "mean_variance_lambda_3",
@@ -1514,6 +1617,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE"
       ],
       "name": "mean_variance_lambda_10",
@@ -1528,6 +1632,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-SENSE",
         "FH-SMALLN"
       ],
@@ -1542,6 +1647,7 @@
       "error": "Objective 'VAR_SAMPLE' ('Minimize portfolio variance') requires a risk model, which this blueprint lacks. Refusing to emit a feasibility program that omits the requested second-moment objective.",
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-PARTIAL",
         "FH-PARTIAL",
         "FH-RECON"
@@ -1556,6 +1662,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-PARTIAL",
         "FH-PARTIAL",
         "FH-RECON"
@@ -1570,6 +1677,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-PARTIAL",
         "FH-PARTIAL",
         "FH-RECON",
@@ -1585,6 +1693,7 @@
       "contract_sourced": false,
       "failed_gates": [],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-PARTIAL",
         "FH-PARTIAL",
         "FH-RECON",
@@ -1602,6 +1711,7 @@
         "HORIZON"
       ],
       "hazards": [
+        "FH-GRAMMAR",
         "FH-PARTIAL",
         "FH-PARTIAL",
         "FH-RECON",
@@ -1741,6 +1851,10 @@
     }
   ],
   "top_hazards": [
+    {
+      "code": "FH-GRAMMAR",
+      "count": 82
+    },
     {
       "code": "FH-SENSE",
       "count": 74

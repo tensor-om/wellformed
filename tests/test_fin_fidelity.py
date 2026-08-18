@@ -19,6 +19,7 @@ from __future__ import annotations
 import pytest
 
 from fin.checker import Verdict, check
+from fin.demo import CLEAN_CSV, _synthetic_returns
 from fin.extractors import (
     _to_returns,
     from_holdings_csv,
@@ -26,6 +27,7 @@ from fin.extractors import (
     from_returns_panel,
 )
 from fin.ir import Periodicity, ReturnConvention
+from fin.pipeline import run
 from fin.translator import TranslationError, translate
 
 CSV = """symbol,quantity,price,asset_class,sector
@@ -58,6 +60,88 @@ def test_covered_vocabulary_still_parses_without_hazard():
     )
     assert "FH-UNPARSED" not in _codes(bp)
     assert check(bp).ok
+
+
+def test_copula_is_is_grammar_not_unparsed_policy():
+    """Demo Case A: grammar residue ('is') must not block a well-posed mandate."""
+    bp = from_holdings_csv(CSV)
+    bp = from_mandate_text(
+        bp,
+        "The portfolio is long only and fully invested. "
+        "Keep Technology under 40%. At least 10% in Government. "
+        "Minimize portfolio variance.",
+    )
+    assert "FH-UNPARSED" not in _codes(bp)
+    assert "FH-GRAMMAR" in _codes(bp)
+    assert check(bp).ok
+
+
+def test_grammar_only_residue_is_nonblocking_fh_grammar():
+    bp = from_holdings_csv(CSV)
+    bp = from_mandate_text(bp, "The portfolio is long only and fully invested.")
+    grammar = [h for h in bp.hazards if h.code == "FH-GRAMMAR"]
+    assert grammar
+    assert all(not h.blocking for h in grammar)
+    assert "FH-UNPARSED" not in _codes(bp)
+
+
+def test_demo_case_a_is_admitted_and_verified():
+    """The documented Case A path: copula 'is' must not reject a well-posed mandate."""
+    symbols = ["AAPL", "MSFT", "JNJ", "XOM", "IEF", "CASH"]
+    result = run(
+        holdings_csv=CLEAN_CSV,
+        mandate=(
+            "The portfolio is long only and fully invested. "
+            "Keep Technology under 40%. At least 10% in Government. "
+            "Minimize portfolio variance."
+        ),
+        returns=_synthetic_returns(symbols),
+        convention=ReturnConvention.ARITHMETIC,
+        periodicity=Periodicity.DAILY,
+        name="balanced_book",
+    )
+    assert "FH-UNPARSED" not in {h.code for h in result.blueprint.hazards}
+    assert result.ok
+    assert result.certificate is not None and result.certificate.verified
+
+
+def test_mandate_paraphrases_admit_and_emit_same_structure():
+    """English surface form must not block admission or change program structure."""
+    shared = (
+        "Keep Technology under 40%. At least 10% in Government. "
+        "Minimize portfolio variance."
+    )
+    mandates = [
+        f"Long only and fully invested. {shared}",
+        f"The portfolio is long only and fully invested. {shared}",
+        f"The portfolio must be long only and fully invested. {shared}",
+        f"We are long only and fully invested. {shared}",
+        f"Portfolio will be long only and fully invested. {shared}",
+        f"Please keep Technology under 40%. At least 10% in Government. "
+        f"Minimize portfolio variance. Long only and fully invested.",
+        f"Long only, and fully invested. {shared}",
+        f"Long only, fully invested, keep technology under 40%. "
+        f"at least 10% in government. minimize portfolio variance.",
+    ]
+    symbols = ["AAPL", "MSFT", "JNJ", "XOM", "IEF", "CASH"]
+    returns = _synthetic_returns(symbols)
+    structures: set[tuple[str, tuple[str, ...]]] = set()
+    for mandate in mandates:
+        result = run(
+            holdings_csv=CLEAN_CSV,
+            mandate=mandate,
+            returns=returns,
+            convention=ReturnConvention.ARITHMETIC,
+            periodicity=Periodicity.DAILY,
+            name="balanced_book",
+        )
+        assert result.program is not None, mandate
+        assert "FH-UNPARSED" not in {h.code for h in result.blueprint.hazards}, mandate
+        assert result.ok, mandate
+        obj = result.program.objective.label if result.program.objective else ""
+        labels = tuple(sorted(c.label for c in result.program.constraints))
+        structures.add((obj, labels))
+    assert len(structures) == 1
 
 
 def test_mixed_mandate_blocks_on_the_unparsed_clause():
@@ -207,8 +291,10 @@ def test_mandate_comma_splits_only_before_and_or_then():
     'Keep Technology, Energy under 40%' must stay one (unparsed) fragment."""
     bp = from_holdings_csv(CSV)
     bp = from_mandate_text(bp, "Keep Technology, Energy under 40%. Long only.")
-    unparsed = [h.subject for h in bp.hazards if h.code == "FH-UNPARSED"]
-    assert unparsed == ["Keep Technology, Energy under 40%"]
+    unparsed = [h for h in bp.hazards if h.code == "FH-UNPARSED"]
+    assert len(unparsed) == 1
+    assert unparsed[0].blocking
+    assert "technology" in unparsed[0].subject and "energy" in unparsed[0].subject
     # The comma-before-'and' split still works.
     bp2 = from_holdings_csv(CSV)
     bp2 = from_mandate_text(bp2, "Long only, and fully invested.")

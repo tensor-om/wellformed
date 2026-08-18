@@ -407,6 +407,8 @@ def test_unsigned_entries_are_listed_for_action():
     cov = coverage_report({})
     assert "common stock" in cov["unsigned_entries"]
     assert cov["unsigned_entries"] == sorted(cov["unsigned_entries"])
+    assert cov["function_word_count"] == len(PhiFin.FUNCTION_WORDS)
+    assert "is" in cov["function_words"]
 
 
 # ---------------------------------------------------------------------------
@@ -420,6 +422,19 @@ def test_unsigned_entries_are_listed_for_action():
 #   * a fingerprint sensitive to every field that matters,
 #   * a context manager that snapshots, refuses to nest, and verifies on exit,
 #   * an autouse guard in conftest.py that checks after EVERY test in the suite.
+
+
+def test_fingerprint_covers_function_words():
+    from fin.phi_fin import PhiFin
+
+    before = PhiFin.fingerprint()
+    original = PhiFin.FUNCTION_WORDS
+    try:
+        PhiFin.FUNCTION_WORDS = frozenset({*original, "xyzzygrammar"})
+        assert PhiFin.fingerprint() != before
+    finally:
+        PhiFin.FUNCTION_WORDS = original
+    assert PhiFin.fingerprint() == before
 
 
 def test_fingerprint_is_stable_across_calls():

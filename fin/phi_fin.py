@@ -766,6 +766,36 @@ class PhiFin:
         ),
     }
 
+    # -- mandate function words --------------------------------------------
+    #
+    # English grammar that carries no policy content once intent rules have fired.
+    # Lives here -- beside ASSET_MAP / STAT_MAP -- so it is fingerprinted, auditable,
+    # and sign-off-visible rather than buried in fin.extractors as a private regex.
+    #
+    # A word is admissible only if no φ intent rule or ambiguous term depends on it
+    # as policy vocabulary. Residue that reduces to nothing but these words is
+    # FH-GRAMMAR (non-blocking); residue with any other token is FH-UNPARSED.
+
+    FUNCTION_WORDS: frozenset[str] = frozenset(
+        {
+            # copulas / auxiliaries
+            "am", "are", "be", "been", "being", "is", "was", "were",
+            # modals
+            "can", "could", "may", "might", "must", "shall", "should", "will", "would",
+            # auxiliaries
+            "do", "does", "did", "have", "has", "had",
+            # pronouns / determiners
+            "all", "any", "each", "it", "its", "our", "that", "these", "this", "those",
+            "us", "we",
+            # politeness
+            "kindly", "please",
+            # prepositions (policy-free in mandate residue)
+            "as", "at", "by", "for", "from", "in", "of", "on", "to", "with",
+            # connectives / articles / portfolio framing
+            "a", "an", "and", "also", "book", "portfolio", "then", "the",
+        }
+    )
+
     # -- declared-intent vocabulary ----------------------------------------
     #
     # Phrases that resolve to whole objectives or constraints. Regex-anchored so
@@ -860,6 +890,23 @@ class PhiFin:
     @staticmethod
     def _norm(s: str) -> str:
         return re.sub(r"[^a-z0-9\s-]", "", s.strip().lower())
+
+    @classmethod
+    def is_function_word(cls, word: str) -> bool:
+        """True when *word* is English grammar, not mandate policy vocabulary."""
+        return cls._norm(word) in cls.FUNCTION_WORDS
+
+    @classmethod
+    def strip_function_words(cls, text: str) -> str:
+        """Return mandate *content* words after removing function words."""
+        words = re.findall(r"[a-z][a-z'-]*", text.lower())
+        content = [w for w in words if not cls.is_function_word(w)]
+        return " ".join(content)
+
+    @classmethod
+    def function_words_sorted(cls) -> tuple[str, ...]:
+        """Stable listing for audit output."""
+        return tuple(sorted(cls.FUNCTION_WORDS))
 
     # -- context-dependent senses ------------------------------------------
     #
@@ -1122,6 +1169,7 @@ class PhiFin:
                 k: [(s.primitive, s.strength.value, s.guard_name, s.why) for s in senses]
                 for k, senses in sorted(cls.SENSES.items())
             },
+            "function_words": cls.function_words_sorted(),
         }
         blob = json.dumps(payload, sort_keys=True).encode()
         return hashlib.sha256(blob).hexdigest()[:16]
@@ -1134,6 +1182,7 @@ class PhiFin:
             "asset_terms": len(cls.ASSET_MAP),
             "stat_terms": len(cls.STAT_MAP),
             "intent_rules": len(cls.INTENT_RULES),
+            "function_words": len(cls.FUNCTION_WORDS),
             "exact": sum(1 for e in all_entries if e.confidence == MappingConfidence.EXACT),
             "partial": sum(1 for e in all_entries if e.confidence == MappingConfidence.PARTIAL),
             "ambiguous": sum(1 for e in all_entries if e.confidence == MappingConfidence.UNKNOWN),

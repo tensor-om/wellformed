@@ -963,6 +963,20 @@ def from_mandate_text(bp: PortfolioBlueprint, text: str) -> PortfolioBlueprint:
                 )
             )
         residual = _unmatched_policy_text(frag, [(start, end) for *_, start, end in matches])
+        raw_residual = _raw_unmatched_policy_text(frag, [(start, end) for *_, start, end in matches])
+        if not raw_residual:
+            continue
+        if not residual:
+            bp.hazards.append(
+                Hazard(
+                    "FH-GRAMMAR",
+                    f"Mandate residue {raw_residual!r} is English function words only; "
+                    f"the constraint vocabulary in this clause was parsed elsewhere.",
+                    blocking=False,
+                    subject=raw_residual,
+                )
+            )
+            continue
         if residual:
             # Did it use an ambiguous word? Then this is a refusal, not a no-op.
             #
@@ -1003,8 +1017,8 @@ def from_mandate_text(bp: PortfolioBlueprint, text: str) -> PortfolioBlueprint:
                 bp.hazards.append(
                     Hazard(
                         "FH-UNPARSED",
-                        f"Mandate fragment {residual!r} matched no intent rule. It may state "
-                        f"a real constraint this system cannot express; refusing to emit "
+                        f"Mandate fragment {residual!r} matched no intent rule and contains "
+                        f"policy vocabulary this system cannot express; refusing to emit "
                         f"a program that silently omits it. Rephrase using covered "
                         f"vocabulary or remove the clause.",
                         blocking=True,
@@ -1014,24 +1028,24 @@ def from_mandate_text(bp: PortfolioBlueprint, text: str) -> PortfolioBlueprint:
     return bp
 
 
-def _unmatched_policy_text(fragment: str, spans: Sequence[tuple[int, int]]) -> str:
-    """Return meaningful text not covered by an intent rule.
-
-    Rule matches are masked rather than removed so overlapping matches cannot
-    change positions.  Bare connective words are grammar, not policy.
-    """
+def _raw_unmatched_policy_text(fragment: str, spans: Sequence[tuple[int, int]]) -> str:
+    """Text not covered by an intent rule, before function-word stripping."""
     covered = [False] * len(fragment)
     for start, end in spans:
         for i in range(max(0, start), min(len(fragment), end)):
             covered[i] = True
     remaining = "".join(char if not covered[i] else " " for i, char in enumerate(fragment))
-    remaining = re.sub(
-        r"\b(?:and|then|also|with|a|an|the|portfolio|should|be)\b",
-        " ",
-        remaining,
-        flags=re.IGNORECASE,
-    )
     return re.sub(r"\s+", " ", remaining).strip(" ,")
+
+
+def _unmatched_policy_text(fragment: str, spans: Sequence[tuple[int, int]]) -> str:
+    """Return mandate *content* not covered by an intent rule.
+
+    Rule matches are masked rather than removed so overlapping matches cannot
+    change positions. Function words (PhiFin.FUNCTION_WORDS) are grammar, not
+    policy -- they are stripped here rather than living in a private regex.
+    """
+    return PhiFin.strip_function_words(_raw_unmatched_policy_text(fragment, spans))
 
 
 # ---------------------------------------------------------------------------

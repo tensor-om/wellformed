@@ -234,6 +234,7 @@ def cmd_audit(args: argparse.Namespace) -> int:
         print(f"signed off         : {sc['signed_off']}")
         print(f"unsigned           : {sc['unsigned']}")
         print(f"fraction confirmed : {sc['fraction_signed']:.1%}")
+        print(f"function words     : {sc['function_word_count']} (grammar, fingerprinted)")
         reviewers = sc["reviewers"]
         if isinstance(reviewers, list) and reviewers:
             print(f"reviewers          : {reviewers}")

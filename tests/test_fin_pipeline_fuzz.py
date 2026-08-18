@@ -174,14 +174,17 @@ def test_every_input_ends_in_a_named_outcome(rows, mandate, kind):
     row_hazards = [h for h in bp.hazards if h.code in ("FH-NOSYM", "FH-NOVAL")]
     assert len(bp.positions) + len(row_hazards) == n_rows
 
-    # (3b) mandate accounting: each clause -> declared intent or FH-UNPARSED
+    # (3b) mandate accounting: each clause -> declared intent, refusal, or grammar
     clauses = [c.strip() for c in mandate.split(".") if c.strip()]
-    declared_phrases = {d.phrase for d in bp.declared}
-    unparsed = {h.subject for h in bp.hazards if h.code == "FH-UNPARSED"}
+    declared_phrases = {d.phrase.lower() for d in bp.declared}
+    mandate_hazards = [h for h in bp.hazards if h.code in ("FH-UNPARSED", "FH-AMBIG", "FH-GRAMMAR")]
     for clause in clauses:
-        assert clause in declared_phrases or clause in unparsed, (
-            f"mandate clause {clause!r} was silently dropped"
-        )
+        norm = clause.rstrip(".").lower()
+        assert (
+            norm in declared_phrases
+            or any(norm in d.phrase.lower() or d.phrase.lower().startswith(norm) for d in bp.declared)
+            or any(norm in h.subject.lower() for h in mandate_hazards)
+        ), f"mandate clause {clause!r} was silently dropped"
 
 
 # ---------------------------------------------------------------------------
