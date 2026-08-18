@@ -85,6 +85,27 @@ def test_grammar_only_residue_is_nonblocking_fh_grammar():
     assert "FH-UNPARSED" not in _codes(bp)
 
 
+def test_numeric_residue_is_unparsed_not_grammar():
+    """A bare quantity is policy residue, not English grammar."""
+    bp = from_holdings_csv(CSV)
+    bp = from_mandate_text(bp, "Long only. 30.")
+    assert "FH-UNPARSED" in _codes(bp)
+    assert "FH-GRAMMAR" not in _codes(bp)
+    assert check(bp).verdict == Verdict.REJECTED
+    unparsed = [h for h in bp.hazards if h.code == "FH-UNPARSED"]
+    assert any("30" in h.subject for h in unparsed)
+
+
+def test_decimal_split_residue_is_unparsed_not_grammar():
+    """Sentence split on '.' inside 12.5% must not tag '5%' as grammar."""
+    bp = from_holdings_csv(CSV)
+    bp = from_mandate_text(bp, "Keep Technology under 12.5%. Long only.")
+    grammar = [h for h in bp.hazards if h.code == "FH-GRAMMAR"]
+    unparsed = [h for h in bp.hazards if h.code == "FH-UNPARSED"]
+    assert not any("5%" in h.subject for h in grammar)
+    assert any("5%" in h.subject for h in unparsed)
+
+
 def test_demo_case_a_is_admitted_and_verified():
     """The documented Case A path: copula 'is' must not reject a well-posed mandate."""
     symbols = ["AAPL", "MSFT", "JNJ", "XOM", "IEF", "CASH"]

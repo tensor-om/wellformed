@@ -899,7 +899,7 @@ class PhiFin:
     @classmethod
     def strip_function_words(cls, text: str) -> str:
         """Return mandate *content* words after removing function words."""
-        words = re.findall(r"[a-z][a-z'-]*", text.lower())
+        words = re.findall(r"[a-z][a-z'-]*|\d[\d.,]*%?", text.lower())
         content = [w for w in words if not cls.is_function_word(w)]
         return " ".join(content)
 
