@@ -971,15 +971,19 @@ def from_mandate_text(bp: PortfolioBlueprint, text: str) -> PortfolioBlueprint:
         if not raw_residual:
             continue
         if not residual:
-            bp.hazards.append(
-                Hazard(
-                    "FH-GRAMMAR",
-                    f"Mandate residue {raw_residual!r} is English function words only; "
-                    f"the constraint vocabulary in this clause was parsed elsewhere.",
-                    blocking=False,
-                    subject=raw_residual,
+            # "and" between two parsed intents is not an auditable fact.
+            # Record FH-GRAMMAR only when copulas, modals, or framing remain
+            # ("The portfolio must be").
+            if PhiFin.strip_connectives(raw_residual):
+                bp.hazards.append(
+                    Hazard(
+                        "FH-GRAMMAR",
+                        f"Mandate residue {raw_residual!r} is English function words only; "
+                        f"the constraint vocabulary in this clause was parsed elsewhere.",
+                        blocking=False,
+                        subject=raw_residual,
+                    )
                 )
-            )
             continue
         if residual:
             # Did it use an ambiguous word? Then this is a refusal, not a no-op.

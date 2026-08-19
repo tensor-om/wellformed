@@ -85,6 +85,15 @@ def test_grammar_only_residue_is_nonblocking_fh_grammar():
     assert "FH-UNPARSED" not in _codes(bp)
 
 
+def test_connective_and_is_not_recorded_as_grammar():
+    """'Long only and fully invested' leftover 'and' is clause glue, not an audit fact."""
+    bp = from_holdings_csv(CSV)
+    bp = from_mandate_text(bp, "Long only and fully invested.")
+    assert "FH-GRAMMAR" not in _codes(bp)
+    assert "FH-UNPARSED" not in _codes(bp)
+    assert {d.primitive for d in bp.declared} == {"WEIGHT_BOX", "WEIGHT_SUM"}
+
+
 def test_numeric_residue_is_unparsed_not_grammar():
     """A bare quantity is policy residue, not English grammar."""
     bp = from_holdings_csv(CSV)

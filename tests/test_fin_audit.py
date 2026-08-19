@@ -437,6 +437,25 @@ def test_fingerprint_covers_function_words():
     assert PhiFin.fingerprint() == before
 
 
+def test_fingerprint_covers_connectives():
+    from fin.phi_fin import PhiFin
+
+    before = PhiFin.fingerprint()
+    original = PhiFin.CONNECTIVES
+    try:
+        PhiFin.CONNECTIVES = frozenset({*original, "xyzzyand"})
+        assert PhiFin.fingerprint() != before
+    finally:
+        PhiFin.CONNECTIVES = original
+    assert PhiFin.fingerprint() == before
+
+
+def test_connectives_are_a_subset_of_function_words():
+    from fin.phi_fin import PhiFin
+
+    assert PhiFin.CONNECTIVES <= PhiFin.FUNCTION_WORDS
+
+
 def test_fingerprint_is_stable_across_calls():
     from fin.phi_fin import PhiFin
 

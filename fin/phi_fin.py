@@ -774,7 +774,9 @@ class PhiFin:
     #
     # A word is admissible only if no φ intent rule or ambiguous term depends on it
     # as policy vocabulary. Residue that reduces to nothing but these words is
-    # FH-GRAMMAR (non-blocking); residue with any other token is FH-UNPARSED.
+    # either silent (CONNECTIVES only -- "and" between two parsed clauses) or
+    # FH-GRAMMAR (copulas/modals/framing -- "The portfolio must be"). Residue with
+    # any other token is FH-UNPARSED.
 
     FUNCTION_WORDS: frozenset[str] = frozenset(
         {
@@ -795,6 +797,11 @@ class PhiFin:
             "a", "an", "and", "also", "book", "portfolio", "then", "the",
         }
     )
+
+    # Clause glue that is not an auditable fact. "Long only and fully invested"
+    # leaves "and" after both intents fire; recording that is noise, not signal.
+    # Must be a subset of FUNCTION_WORDS (enforced in tests).
+    CONNECTIVES: frozenset[str] = frozenset({"a", "an", "and", "also", "the", "then"})
 
     # -- declared-intent vocabulary ----------------------------------------
     #
@@ -902,6 +909,12 @@ class PhiFin:
         words = re.findall(r"[a-z][a-z'-]*|\d[\d.,]*%?", text.lower())
         content = [w for w in words if not cls.is_function_word(w)]
         return " ".join(content)
+
+    @classmethod
+    def strip_connectives(cls, text: str) -> str:
+        """Return tokens after removing clause-glue connectives only."""
+        words = re.findall(r"[a-z][a-z'-]*|\d[\d.,]*%?", text.lower())
+        return " ".join(w for w in words if cls._norm(w) not in cls.CONNECTIVES)
 
     @classmethod
     def function_words_sorted(cls) -> tuple[str, ...]:
@@ -1170,6 +1183,7 @@ class PhiFin:
                 for k, senses in sorted(cls.SENSES.items())
             },
             "function_words": cls.function_words_sorted(),
+            "connectives": tuple(sorted(cls.CONNECTIVES)),
         }
         blob = json.dumps(payload, sort_keys=True).encode()
         return hashlib.sha256(blob).hexdigest()[:16]

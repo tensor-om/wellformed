@@ -280,7 +280,7 @@ extraction and admission:
 | `FH-FXBASE` | Foreign currency without an FX rate to base |
 | `FH-AMBIG` | Mandate rests on an ambiguous term ("risk", "volatility") |
 | `FH-UNPARSED` | Mandate residue has policy vocabulary with no intent rule; refusing to drop it |
-| `FH-GRAMMAR` | Mandate residue is English function words only (non-blocking; parsed elsewhere in clause) |
+| `FH-GRAMMAR` | Non-connective function-word residue (copulas/modals/framing); non-blocking. Pure `and`/`the`/`a` is dropped silently |
 | `FH-RETCONV` / `FH-PERIOD` | Return convention / periodicity unstated |
 | `FH-JSONPARSE` | Supplied `--risk-model` file is not valid JSON |
 | `FH-MEASURE` | Covariance (or μ) measure not PHYSICAL or RISK_NEUTRAL |
